@@ -21,6 +21,8 @@ Les BasicEvents peuvent être définis dans l'interface. Il s'agit d'évènement
 - `seuil` : une occurrence est enregistrée lorsque la valeur issue du capteur dépasse une valeur donnée ;
 - `intervalle` : une occurrence est enregistrée lorsque la valeur issue du capteur n'appartient pas à l'intervalle défini par l'admin.
 
+**Note** : les contacts de porte envoient la valeur `1` quand ils sont fermés et `0` quand ils sont ouverts.
+
 Les Event sont des évènements de haut niveau. Ils sont composés de plusieurs BasicEvents ainsi que d'une plage horaire. Une expression permet de définir les BasicEvents concernés. Cette expression peut contenir les opérateurs logique OU ( `||`), ET (`&&`) et NON (`!`).
 
 Les alertes sont composés d'un évènement déclencheur, d'une expression et d'un délai. À partir de chaque occurrence de l'évènement déclencheur, l'expression sera évaluée en se basant sur les occurrences de BasicEvent et d'Event contenu dans l'intervalle de temps donnée pour savoir si l'occurrence de l'alerte doit être créée ou non.
