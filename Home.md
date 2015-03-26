@@ -2,7 +2,7 @@
 
 1. Cloner le dépôt
 2. Ouvrir un terminal
-3. exécuter `activator` puis `run -Dhttp.port=80 -Dhttps.port=443`
+3. Exécuter `activator` puis `run -Dhttp.port=80 -Dhttps.port=443`
 
 Il faut noter que le premier lancement peut-être long étant donnée qu'Activator télécharge les dépendances.
 
