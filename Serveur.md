@@ -8,10 +8,6 @@ Il faut noter que le premier lancement peut-être long étant donné qu'Activato
 
 # Utilisation serveur
 
-Le serveur dispose de deux types de comptes : admin et invité.
-Le premier peut effectuer le paramétrage des évènements, des capteurs, des alertes.
-Le second ne peut que consulter les données.
-
 ## Capteur
 
 Lorsque que la passerelle est appareillée à un nouveau capteur, les informations de ce dernier sont remontées au serveur via l'API. Il est alors possible d'éditer le nom, l'emplacement et la description du capteur.
@@ -34,3 +30,15 @@ Les Event sont des évènements de haut niveau. Ils sont composés de plusieurs 
 ## Alerte
 
 Les alertes sont composées d'un évènement déclencheur, d'une expression et d'un délai. À partir de chaque occurrence de l'évènement déclencheur, l'expression sera évaluée en se basant sur les occurrences de BasicEvent et d'Event contenues dans l'intervalle de temps donné pour savoir si l'occurrence de l'alerte doit être créée ou non.
+
+## API et Token
+
+Certaines actions de l'[API](http://docs.iot3.apiary.io/) sont protégées par l'utilisation d'un token révocable. La liste des tokens est présente dans la base de données. Les modifications et ajouts se font à la main dans la base. (Voir [Accéder à la base de données](../Acc%C3%A9der-%C3%A0-la-base-de-donn%C3%A9es))
+
+## Utilisateur
+
+Le serveur dispose de deux types de comptes : admin et invité.
+Le premier peut effectuer le paramétrage des évènements, des capteurs, des alertes.
+Le second ne peut que consulter les données.
+Les mots de passes sont hashés avec SHA-1.
+Il faut insérer les utilisateurs à la main dans la base de données. (Voir [Accéder à la base de données](../Acc%C3%A9der-%C3%A0-la-base-de-donn%C3%A9es))
